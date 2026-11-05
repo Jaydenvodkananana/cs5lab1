@@ -1,0 +1,11 @@
+problem,status,length,seconds,nodes
+light_problem.pddl,ok,1,0.0703,2026
+p01.pddl,ok,4,0.0705,2026
+p02.pddl,ok,6,0.0706,2026
+p03.pddl,ok,8,0.0683,2026
+p04.pddl,ok,10,0.0831,2026
+lp01.pddl,ok,10,0.1071,2026
+lp02.pddl,ok,18,0.1812,2026
+lp03.pddl,ok,26,1.9391,2026
+hanoi3.pddl,ok,7,0.085,2026
+hanoi4.pddl,ok,15,0.1055,2026

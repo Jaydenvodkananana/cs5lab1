@@ -1,0 +1,7 @@
+search,heuristic,p03_status,p03_length,p03_seconds,p03_nodes,p04_status,p04_length,p04_seconds,p04_nodes
+bfs,-,ok,8,0.0749,2026,ok,10,0.0649,2026
+astar,blind,ok,8,0.0621,2026,ok,10,0.062,2026
+astar,hmax,ok,8,0.0635,2026,ok,10,0.0623,2026
+astar,lmcut,ok,8,0.0641,2026,ok,10,0.068,2026
+astar,hff,ok,8,0.0607,2026,ok,10,0.0591,2026
+gbf,hff,ok,8,0.0613,2026,ok,10,0.0586,2026

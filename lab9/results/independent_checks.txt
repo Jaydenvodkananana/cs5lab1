@@ -1,0 +1,135 @@
+
+====== light_problem ======
+ 1. (turn-on lamp)  OK
+FINAL: VALID; goal=[('on', 'lamp')]
+
+====== p01 ======
+ 1. (pick-up b)  OK
+ 2. (stack b c)  OK
+ 3. (pick-up a)  OK
+ 4. (stack a b)  OK
+FINAL: VALID; goal=[('on', 'a', 'b'), ('on', 'b', 'c')]
+
+====== p02 ======
+ 1. (unstack c a)  OK
+ 2. (put-down c)  OK
+ 3. (pick-up b)  OK
+ 4. (stack b c)  OK
+ 5. (pick-up a)  OK
+ 6. (stack a b)  OK
+FINAL: VALID; goal=[('on', 'a', 'b'), ('on', 'b', 'c')]
+
+====== p03 ======
+ 1. (unstack a b)  OK
+ 2. (put-down a)  OK
+ 3. (unstack b c)  OK
+ 4. (stack b a)  OK
+ 5. (unstack c d)  OK
+ 6. (stack c b)  OK
+ 7. (pick-up d)  OK
+ 8. (stack d c)  OK
+FINAL: VALID; goal=[('on', 'b', 'a'), ('on', 'c', 'b'), ('on', 'd', 'c')]
+
+====== p04 ======
+ 1. (unstack a b)  OK
+ 2. (put-down a)  OK
+ 3. (unstack b c)  OK
+ 4. (stack b a)  OK
+ 5. (unstack c d)  OK
+ 6. (stack c b)  OK
+ 7. (unstack d e)  OK
+ 8. (stack d c)  OK
+ 9. (pick-up e)  OK
+10. (stack e d)  OK
+FINAL: VALID; goal=[('on', 'b', 'a'), ('on', 'c', 'b'), ('on', 'd', 'c'), ('on', 'e', 'd')]
+
+====== lp01 ======
+ 1. (load-truck pkg1 t1 c1-1)  OK
+ 2. (drive-truck t1 c1-1 a1 city1)  OK
+ 3. (unload-truck pkg1 t1 a1)  OK
+ 4. (drive-truck t2 c2-1 a2 city2)  OK
+ 5. (load-airplane pkg1 plane1 a1)  OK
+ 6. (fly-airplane plane1 a1 a2)  OK
+ 7. (unload-airplane pkg1 plane1 a2)  OK
+ 8. (load-truck pkg1 t2 a2)  OK
+ 9. (drive-truck t2 a2 c2-1 city2)  OK
+10. (unload-truck pkg1 t2 c2-1)  OK
+FINAL: VALID; goal=[('at', 'pkg1', 'c2-1')]
+
+====== lp02 ======
+ 1. (load-truck pkg1 t1 c1-1)  OK
+ 2. (load-truck pkg2 t2 c2-1)  OK
+ 3. (drive-truck t1 c1-1 a1 city1)  OK
+ 4. (unload-truck pkg1 t1 a1)  OK
+ 5. (drive-truck t2 c2-1 a2 city2)  OK
+ 6. (unload-truck pkg2 t2 a2)  OK
+ 7. (load-airplane pkg1 plane1 a1)  OK
+ 8. (fly-airplane plane1 a1 a2)  OK
+ 9. (load-airplane pkg2 plane1 a2)  OK
+10. (unload-airplane pkg1 plane1 a2)  OK
+11. (load-truck pkg1 t2 a2)  OK
+12. (drive-truck t2 a2 c2-1 city2)  OK
+13. (unload-truck pkg1 t2 c2-1)  OK
+14. (fly-airplane plane1 a2 a1)  OK
+15. (unload-airplane pkg2 plane1 a1)  OK
+16. (load-truck pkg2 t1 a1)  OK
+17. (drive-truck t1 a1 c1-2 city1)  OK
+18. (unload-truck pkg2 t1 c1-2)  OK
+FINAL: VALID; goal=[('at', 'pkg1', 'c2-1'), ('at', 'pkg2', 'c1-2')]
+
+====== lp03 ======
+ 1. (load-truck pkg1 t1 c1-1)  OK
+ 2. (load-truck pkg2 t2 c2-1)  OK
+ 3. (drive-truck t1 c1-1 c1-2 city1)  OK
+ 4. (load-truck pkg3 t1 c1-2)  OK
+ 5. (drive-truck t1 c1-2 a1 city1)  OK
+ 6. (unload-truck pkg1 t1 a1)  OK
+ 7. (unload-truck pkg3 t1 a1)  OK
+ 8. (drive-truck t2 c2-1 a2 city2)  OK
+ 9. (unload-truck pkg2 t2 a2)  OK
+10. (load-airplane pkg1 plane1 a1)  OK
+11. (load-airplane pkg3 plane1 a1)  OK
+12. (fly-airplane plane1 a1 a2)  OK
+13. (load-airplane pkg2 plane1 a2)  OK
+14. (unload-airplane pkg1 plane1 a2)  OK
+15. (load-truck pkg1 t2 a2)  OK
+16. (unload-airplane pkg3 plane1 a2)  OK
+17. (load-truck pkg3 t2 a2)  OK
+18. (drive-truck t2 a2 c2-1 city2)  OK
+19. (unload-truck pkg3 t2 c2-1)  OK
+20. (drive-truck t2 c2-1 c2-2 city2)  OK
+21. (unload-truck pkg1 t2 c2-2)  OK
+22. (fly-airplane plane1 a2 a1)  OK
+23. (unload-airplane pkg2 plane1 a1)  OK
+24. (load-truck pkg2 t1 a1)  OK
+25. (drive-truck t1 a1 c1-2 city1)  OK
+26. (unload-truck pkg2 t1 c1-2)  OK
+FINAL: VALID; goal=[('at', 'pkg1', 'c2-2'), ('at', 'pkg2', 'c1-2'), ('at', 'pkg3', 'c2-1')]
+
+====== hanoi3 ======
+ 1. (move d1 d2 p3)  OK
+ 2. (move d2 d3 p2)  OK
+ 3. (move d1 p3 d2)  OK
+ 4. (move d3 p1 p3)  OK
+ 5. (move d1 d2 p1)  OK
+ 6. (move d2 p2 d3)  OK
+ 7. (move d1 p1 d2)  OK
+FINAL: VALID; goal=[('on', 'd1', 'd2'), ('on', 'd2', 'd3'), ('on', 'd3', 'p3')]
+
+====== hanoi4 ======
+ 1. (move d1 d2 p2)  OK
+ 2. (move d2 d3 p3)  OK
+ 3. (move d1 p2 d2)  OK
+ 4. (move d3 d4 p2)  OK
+ 5. (move d1 d2 d4)  OK
+ 6. (move d2 p3 d3)  OK
+ 7. (move d1 d4 d2)  OK
+ 8. (move d4 p1 p3)  OK
+ 9. (move d1 d2 d4)  OK
+10. (move d2 d3 p1)  OK
+11. (move d1 d4 d2)  OK
+12. (move d3 p2 d4)  OK
+13. (move d1 d2 p2)  OK
+14. (move d2 p1 d3)  OK
+15. (move d1 p2 d2)  OK
+FINAL: VALID; goal=[('on', 'd1', 'd2'), ('on', 'd2', 'd3'), ('on', 'd3', 'd4'), ('on', 'd4', 'p3')]

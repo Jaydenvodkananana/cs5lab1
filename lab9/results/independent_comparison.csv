@@ -1,0 +1,7 @@
+problem,algorithm,heuristic,steps,expanded_states,seconds
+p03,bfs,-,8,27,0.000127
+p03,astar,missing-goal-facts,8,14,8e-05
+p03,gbf,missing-goal-facts,8,9,4.4e-05
+p04,bfs,-,10,95,0.000618
+p04,astar,missing-goal-facts,10,26,0.000162
+p04,gbf,missing-goal-facts,10,11,7.3e-05
