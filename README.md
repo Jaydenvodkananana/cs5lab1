@@ -1,0 +1,24 @@
+# CS5 лабораториуд
+
+Лаборатори бүр өөрийн хавтастай. Notebook-ууд өгөгдлөө (CSV) өөрийн хавтаснаас уншина.
+
+## ai/ — Хиймэл оюун
+| Хавтас | Сэдэв |
+|---|---|
+| `lab01_search` | Хайлт: BFS, DFS, A* (pyamaze), benchmark |
+| `lab02_minimax` | Minimax, tic-tac-toe (`main.py`, pygame) |
+| `lab03_csp` | CSP: графын будалт, N-queens, sudoku, хуваарь |
+| `lab04_fol` | Нэгдүгээр эрэмбийн логик (pyDatalog, Prolog) |
+| `lab05_logic` | Логик |
+| `lab11_naive_bayes` | Naive Bayes, спам ангилагч |
+| `lab12_mdp` | MDP ба утгын давталт |
+| `lab14_qlearning` | Q-learning (FrozenLake, Taxi, SARSA) |
+
+## datamining/ — Өгөгдлийн олборлолт
+| Хавтас | Сэдэв |
+|---|---|
+| `lab02_students_performance` | Өгөгдлийн шинж чанар, дүрслэл |
+| `lab04_data_preparation` | Өгөгдөл бэлтгэх |
+| `lab05_data_quality` | Өгөгдлийн чанар |
+| `lab06_normalization` | Нормчлол ба интервалд хуваах |
+| `lab09_cubespace` | Data cube, олон хэмжээст шинжилгээ |
