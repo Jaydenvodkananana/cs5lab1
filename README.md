@@ -21,4 +21,6 @@
 | `lab04_data_preparation` | Өгөгдөл бэлтгэх |
 | `lab05_data_quality` | Өгөгдлийн чанар |
 | `lab06_normalization` | Нормчлол ба интервалд хуваах |
+| `lab08_datacube_aoi` | Data cube, AOI |
 | `lab09_cubespace` | Data cube, олон хэмжээст шинжилгээ |
+| `lab11_regression` | Регресс |
