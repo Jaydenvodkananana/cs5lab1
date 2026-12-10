@@ -27,3 +27,4 @@
 | `lab08_datacube_aoi` | Data cube, AOI |
 | `lab09_cubespace` | Data cube, олон хэмжээст шинжилгээ |
 | `lab11_regression` | Регресс |
+| `final_capstone` | Төгсгөлийн capstone төсөл |
