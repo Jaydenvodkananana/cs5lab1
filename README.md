@@ -10,6 +10,8 @@
 | `lab03_csp` | CSP: графын будалт, N-queens, sudoku, хуваарь |
 | `lab04_fol` | Нэгдүгээр эрэмбийн логик (pyDatalog, Prolog) |
 | `lab05_logic` | Логик |
+| `lab9` | Төлөвлөлт (PDDL, pyperplan) |
+| `lab10pgmy` | Lab 10 |
 | `lab11_naive_bayes` | Naive Bayes, спам ангилагч |
 | `lab12_mdp` | MDP ба утгын давталт |
 | `lab14_qlearning` | Q-learning (FrozenLake, Taxi, SARSA) |
@@ -21,6 +23,7 @@
 | `lab04_data_preparation` | Өгөгдөл бэлтгэх |
 | `lab05_data_quality` | Өгөгдлийн чанар |
 | `lab06_normalization` | Нормчлол ба интервалд хуваах |
+| `lab07_datawarehouse_olap` | Data warehouse ба OLAP |
 | `lab08_datacube_aoi` | Data cube, AOI |
 | `lab09_cubespace` | Data cube, олон хэмжээст шинжилгээ |
 | `lab11_regression` | Регресс |
