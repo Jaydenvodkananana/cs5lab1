@@ -1,0 +1,7 @@
+change,problem,status,length,seconds,nodes
+1,p01,ok,4,0.0639,2026
+2,p02,ok,6,0.0612,2026
+3,p01,no-plan,,0.0592,2026
+3,p02,no-plan,,0.0581,2026
+3,p03,no-plan,,0.0587,2026
+4,p03,ok,6,0.0613,2026

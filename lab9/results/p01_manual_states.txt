@@ -1,0 +1,5 @@
+Step 0 (initial): ('clear', 'a'), ('clear', 'b'), ('clear', 'c'), ('handempty',), ('ontable', 'a'), ('ontable', 'b'), ('ontable', 'c')
+Step 1: (pick-up b) -> ('clear', 'a'), ('clear', 'c'), ('holding', 'b'), ('ontable', 'a'), ('ontable', 'c')
+Step 2: (stack b c) -> ('clear', 'a'), ('clear', 'b'), ('handempty',), ('on', 'b', 'c'), ('ontable', 'a'), ('ontable', 'c')
+Step 3: (pick-up a) -> ('clear', 'b'), ('holding', 'a'), ('on', 'b', 'c'), ('ontable', 'c')
+Step 4: (stack a b) -> ('clear', 'a'), ('handempty',), ('on', 'a', 'b'), ('on', 'b', 'c'), ('ontable', 'c')

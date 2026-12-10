@@ -1,0 +1,10 @@
+problem,search,heuristic,status,length,seconds,nodes
+lp01,bfs,-,ok,10,0.0619,2026
+lp01,astar,lmcut,ok,10,0.0671,2026
+lp01,gbf,hff,ok,10,0.0608,2026
+lp02,bfs,-,ok,18,0.0664,2026
+lp02,astar,lmcut,ok,18,0.1743,2026
+lp02,gbf,hff,ok,18,0.0679,2026
+lp03,bfs,-,ok,26,0.2184,2026
+lp03,astar,lmcut,ok,26,1.833,2026
+lp03,gbf,hff,ok,27,0.0772,2026

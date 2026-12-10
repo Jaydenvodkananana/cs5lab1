@@ -1,0 +1,11 @@
+problem,steps,valid
+light_problem,1,True
+p01,4,True
+p02,6,True
+p03,8,True
+p04,10,True
+lp01,10,True
+lp02,18,True
+lp03,26,True
+hanoi3,7,True
+hanoi4,15,True

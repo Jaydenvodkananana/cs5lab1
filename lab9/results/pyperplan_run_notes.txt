@@ -1,0 +1,2 @@
+These CSV results were measured with the real pyperplan using run_all.py.
+All timings are machine dependent and include interpreter startup.

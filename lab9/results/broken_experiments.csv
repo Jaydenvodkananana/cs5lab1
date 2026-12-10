@@ -1,0 +1,7 @@
+change,problem,length,independent_simulator,first_failure
+1,p01,4,REJECTED,"Step 1, (pick-up b): missing [('handempty',)]"
+2,p02,6,REJECTED,"Step 1, (stack b a): missing [('clear', 'a')]"
+3,p01,no plan,NO PLAN,
+3,p02,no plan,NO PLAN,
+3,p03,no plan,NO PLAN,
+4,p03,6,REJECTED,"Step 0, (unstack b c): missing [('clear', 'b')]"
