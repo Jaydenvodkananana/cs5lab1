@@ -15,6 +15,7 @@
 | `lab11_naive_bayes` | Naive Bayes, спам ангилагч |
 | `lab12_mdp` | MDP ба утгын давталт |
 | `lab14_qlearning` | Q-learning (FrozenLake, Taxi, SARSA) |
+| `lab15_multiagent` | Олон агентын систем: Нэшийн тэнцвэр, давтагдсан хоригдлын дилемма, тэмцээн, хувьсал, бот лиг |
 
 ## datamining/ — Өгөгдлийн олборлолт
 | Хавтас | Сэдэв |
