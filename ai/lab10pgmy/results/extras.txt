@@ -1,0 +1,11 @@
+=== 10.7 Sprinkler сүлжээ ===
+check_model: True
+P(Rain=1 | WetGrass=1)              = 0.7079
+P(Rain=1 | WetGrass=1, Sprinkler=1) = 0.3204   <- explaining away: усалгаа нойтныг тайлбарласан
+Sprinkler – Rain, нотолгоогүй:    хамааралтай
+Sprinkler – Rain, Cloudy мэдэгдвэл: хамааралгүй
+Sprinkler – Rain, Cloudy+WetGrass: хамааралтай
+
+=== 10.8 Naive Bayes (Spam -> Free, Link, Meeting) ===
+check_model: True
+P(Spam=1 | Free=1, Link=1, Meeting=0): pgmpy = 0.9344, гараар = 0.11970 / (0.11970 + 0.00840) = 0.9344

@@ -1,0 +1,47 @@
+=== Алхам 1: Rain -> WetGrass ===
+check_model: True
+P(Rain=1 | WetGrass=1) = 0.6923  (гараар 0.18/0.26 = 0.6923)
+
+=== Алхам 3: Alarm сүлжээ ===
+check_model: True
+nodes: ['Burglary', 'Alarm', 'Earthquake', 'JohnCalls', 'MaryCalls']
+edges: [('Burglary', 'Alarm'), ('Alarm', 'JohnCalls'), ('Alarm', 'MaryCalls'), ('Earthquake', 'Alarm')]
+| Burglary   | Burglary(0)   | ... | Burglary(1)          |
+| Earthquake | Earthquake(0) | ... | Earthquake(1)        |
+| Alarm(0)   | 0.999         | ... | 0.050000000000000044 |
+| Alarm(1)   | 0.001         | ... | 0.95                 |
+
+=== Алхам 4: Prior ===
+P(JohnCalls=1) = 0.0521   хүлээгдэх 0.0521
+P(MaryCalls=1) = 0.0117   хүлээгдэх 0.0117
+P(Alarm=1) = 0.0025   хүлээгдэх 0.0025
+
+=== Алхам 5: Posterior ===
+P(Burglary=1 | {'JohnCalls': 1}) = 0.0163   хүлээгдэх 0.0163  [Diagnostic]
+P(Burglary=1 | {'JohnCalls': 1, 'MaryCalls': 1}) = 0.2842   хүлээгдэх 0.2842  [Diagnostic]
+P(Earthquake=1 | {'JohnCalls': 1, 'MaryCalls': 1}) = 0.1761   хүлээгдэх 0.1761  [Diagnostic]
+P(Alarm=1 | {'JohnCalls': 1, 'MaryCalls': 1}) = 0.7607   хүлээгдэх 0.7607  [Diagnostic]
+P(Burglary=1 | {'JohnCalls': 1, 'MaryCalls': 0}) = 0.0051   хүлээгдэх 0.0051  [Diagnostic]
+P(JohnCalls=1 | {'Burglary': 1}) = 0.849   хүлээгдэх 0.849  [Predictive]
+
+=== Алхам 6: Explaining away ===
+P(Burglary=1 | {'Alarm': 1}) = 0.3736   хүлээгдэх 0.3736
+P(Burglary=1 | {'Alarm': 1, 'Earthquake': 1}) = 0.0033   хүлээгдэх 0.0033
+P(Burglary=1 | {'Alarm': 1, 'Earthquake': 0}) = 0.4848   хүлээгдэх 0.4848
+
+active_trail_nodes('Burglary'): {'Burglary': {'MaryCalls', 'Alarm', 'JohnCalls', 'Burglary'}}
+active_trail_nodes('Burglary', observed=['Alarm']): {'Burglary': {'Earthquake', 'Burglary'}}
+local_independencies('JohnCalls'): (JohnCalls ⟂ Burglary, Earthquake, MaryCalls | Alarm)
+
+Хос / нотолгоо / pgmpy-ийн дүгнэлт:
+  Burglary – Earthquake, нотолгоо байхгүй: хамааралгүй
+  Burglary – Earthquake, нотолгоо ['Alarm']: хамааралтай
+  JohnCalls – MaryCalls, нотолгоо байхгүй: хамааралтай
+  JohnCalls – MaryCalls, нотолгоо ['Alarm']: хамааралгүй
+  Burglary – JohnCalls, нотолгоо ['Alarm']: хамааралгүй
+
+=== Алхам 8: Sampling ===
+       N  P(J=1) forward  хүлээн авсан  P(B=1|J,M) rejection
+    1000          0.0550             2                0.0000   (pgmpy rejection_sample, 1000 түүвэр: 0.2750)
+   10000          0.0514            21                0.0952   (pgmpy rejection_sample, 10000 түүвэр: 0.2816)
+  100000          0.0519           219                0.2922   (pgmpy rejection_sample, 100000 түүвэр: 0.2810)

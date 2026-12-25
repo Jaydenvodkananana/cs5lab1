@@ -1,0 +1,30 @@
+check_model: True
+edges: [('Stress', 'Sleep'), ('Sleep', 'Grade'), ('Study', 'Grade'), ('Grade', 'Happy')]
+| Stress(0) | 0.7 |
+| Stress(1) | 0.3 |
+| Stress   | Stress(0)           | Stress(1) |
+| Sleep(0) | 0.19999999999999996 | 0.6       |
+| Sleep(1) | 0.8                 | 0.4       |
+| Study(0) | 0.4 |
+| Study(1) | 0.6 |
+| Study    | Study(0) | Study(0) | Study(1)            | Study(1)            |
+| Sleep    | Sleep(0) | Sleep(1) | Sleep(0)            | Sleep(1)            |
+| Grade(0) | 0.95     | 0.55     | 0.44999999999999996 | 0.09999999999999998 |
+| Grade(1) | 0.05     | 0.45     | 0.55                | 0.9                 |
+| Grade    | Grade(0) | Grade(1)            |
+| Happy(0) | 0.7      | 0.15000000000000002 |
+| Happy(1) | 0.3      | 0.85                |
+
+Төрөл            Асуулт                                pgmpy     enum
+Prior            P(Grade=1 | -)                       0.6016   0.6016
+Predictive       P(Grade=1 | Stress=1)                0.4980   0.4980
+Diagnostic       P(Study=1 | Grade=1)                 0.7859   0.7859
+Explaining away  P(Study=1 | Grade=1, Sleep=1)        0.7500   0.7500
+Explaining away  P(Study=1 | Grade=1, Sleep=0)        0.9429   0.9429
+Diagnostic       P(Stress=1 | Happy=0)                0.3463   0.3463
+
+Study – Sleep хамааралтай юу?
+  нотолгоогүй:    False
+  Grade мэдэгдвэл: True
+
+Зураг: mynet.png
