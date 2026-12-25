@@ -2,7 +2,7 @@ import unittest
 from pathlib import Path
 import sys
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
-from local_planner import make_task, search
+from local_planner import make_task, search  # lab9 folder is on sys.path (line above)
 from sim import check, parse_plan
 
 ROOT=Path(__file__).resolve().parents[1]/'pddl'

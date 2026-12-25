@@ -104,7 +104,10 @@ def main():
     parser.add_argument('problem', help='Problem PDDL, for example pddl/p01.pddl')
     parser.add_argument('plan', help='Plan file, for example pddl/p01.pddl.soln')
     opts = parser.parse_args()
-    from local_planner import read_sexp, get_problem
+    try:  # run from ai/lab9 (python sim.py ...)
+        from local_planner import read_sexp, get_problem
+    except ModuleNotFoundError:  # run from repo root (python -m ai.lab9.sim ...)
+        from ai.lab9.local_planner import read_sexp, get_problem
     obj = read_sexp(Path(opts.problem).read_text(encoding='utf8'))
     data = get_problem(obj)
     init = [tuple(x) for x in data['init']]
